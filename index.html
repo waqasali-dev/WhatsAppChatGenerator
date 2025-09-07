@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake WhatsApp Chat Generator</title>
+  <meta name="description" content="Create fake WhatsApp chats with this easy-to-use generator">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Fake WhatsApp Chat Generator</h1>
+    </header>
+    
+    <main>
+      <div class="chat-container">
+        <div class="chat-header">
+          <h2>WhatsApp Chat</h2>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages">
+          <!-- Messages will be dynamically inserted here -->
+        </div>
+        
+        <div class="message-input">
+          <select id="message-sender">
+            <option value="sender">Sender</option>
+            <option value="receiver">Receiver</option>
+          </select>
+          <input type="text" id="message-text" placeholder="Type a message...">
+          <button id="send-button">Send</button>
+        </div>
+        
+        <div class="chat-actions">
+          <button id="clear-chat">Clear Chat</button>
+          <button id="save-chat">Save as Screenshot</button>
+        </div>
+      </div>
+    </main>
+    
+    <footer>
+      <p>&copy; 2023 Fake WhatsApp Chat Generator. All rights reserved.</p>
+    </footer>
+  </div>
+  
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

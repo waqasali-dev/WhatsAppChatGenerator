@@ -1,0 +1,20 @@
+{
+  "name": "mywebapp",
+  "version": "1.0.0",
+  "description": "A web application that allows users to create fake WhatsApp chats",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "html2canvas": "^1.4.1"
+  }
+}
